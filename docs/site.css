@@ -1,0 +1,124 @@
+:root {
+    --deep-blue: #1A4C7F;
+    --gold: #D4A64A;
+    --emerald: #2E8B57;
+    --text: #243B53;
+    --muted-text: #5D7184;
+    --page: #FFFFFF;
+    --soft-blue: #F4F8FC;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--text);
+    background-color: var(--page);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    background: var(--page);
+}
+
+.page-content {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 20px;
+    background: linear-gradient(180deg, var(--soft-blue), var(--page));
+}
+
+.maintenance-card {
+    width: min(100%, 680px);
+    padding: 52px 40px;
+    text-align: center;
+    background-color: var(--page);
+    border: 1px solid #E2EAF1;
+    border-top: 5px solid var(--gold);
+    border-radius: 18px;
+    box-shadow: 0 18px 45px rgba(26, 76, 127, 0.12);
+}
+
+.logo {
+    width: 112px;
+    height: 112px;
+    margin: 0 auto 24px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background-color: var(--page);
+    border: 3px solid var(--gold);
+    overflow: hidden;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.eyebrow {
+    margin: 0 0 12px;
+    color: var(--deep-blue);
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+h1 {
+    margin: 0 0 20px;
+    color: var(--emerald);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.2rem, 7vw, 3.8rem);
+    line-height: 1.1;
+}
+
+.message {
+    margin: 12px auto;
+    max-width: 480px;
+    color: var(--muted-text);
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.status {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 10px 16px;
+    border-radius: 999px;
+    color: var(--deep-blue);
+    background-color: #F8EBCF;
+    border: 1px solid #E8CE91;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.footer {
+    width: 100%;
+    padding: 18px 20px;
+    text-align: center;
+    color: var(--deep-blue);
+    background-color: var(--page);
+    border-top: 1px solid #E2EAF1;
+    font-size: 0.85rem;
+}
+
+.footer p {
+    margin: 0;
+}
+
+@media (max-width: 520px) {
+    .page-content {
+        padding: 28px 16px;
+    }
+
+    .maintenance-card {
+        padding: 40px 24px;
+    }
+}
